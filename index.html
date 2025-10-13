@@ -7,32 +7,30 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="card">
-        <div class="search">
-            <input type="text" placeholder="enter your city name" spellcheck="false">
-            <button><img src="img/search.png" alt=""></button>
+   <div class="container">
+    <h1>Weather App</h1>
+    <form action="#">
+        <input type="text" id="city-name" placeholder="Enter your city name">
+        <input type="submit" value="Get weather">
+    </form>
+    <div class="weather-data">
+        <div class="icon">
+            <!-- <img src="https://openweathermap.org/img/wn/01d.png" alt=""> -->
         </div>
-        <div class="weather">
-            <img src="img/rain.png" alt="" class="weather-icon">
-            <h1 class="temp">22°C</h1>
-            <h2 class="city">Kanpur</h2>
-            <div class="details">
-                <div class="col">
-                    <img src="img/humidity.png" alt="">
-                    <div>
-                        <p class="humidity">50%</p>
-                        <p>Humidity</p>
-                    </div>
-                </div>
-                <div class="col">
-                    <img src="img/wind.png" alt="">
-                    <div>
-                        <p class="wind">15 km/hr</p>
-                        <p>Wind Speed</p>
-                    </div>
-                </div>
-            </div>
+        <div class="temp"></div>
+        <div class="desc"></div>
+        <!-- <div class="temp">35°C</div>
+        <div class="desc">haze</div> -->
+        <div class="details">
+            <div></div>
+            <div></div>
+            <div></div>
+            <!-- <div>Feels Like: 35°C</div>
+            <div>Humidity: 45%</div>
+            <div>Wind Speed: 5m/s</div> -->
         </div>
     </div>
+   </div>
+   <script src="script.js"></script>
 </body>
 </html>
